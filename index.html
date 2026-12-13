@@ -46,13 +46,22 @@
   "email": "cole@f8enterprises.com",
   "telephone": "+1-804-402-9353",
   "address": {"@type": "PostalAddress", "addressLocality": "Denver", "addressRegion": "CO", "addressCountry": "US"},
-  "founder": {"@type": "Person", "name": "Cole Caminiti", "jobTitle": "Founder & CEO", "sameAs": ["https://www.linkedin.com/in/cole-caminiti-hughes-0100981a2/"]},
+  "founder": [
+    {"@id": "https://f8enterprises.com/#cole-caminiti"},
+    {"@id": "https://f8enterprises.com/#luke-hogan"},
+    {"@id": "https://f8enterprises.com/#adam-winkler"}
+  ],
+  "employee": [
+    {"@type": "Person", "@id": "https://f8enterprises.com/#cole-caminiti", "name": "Cole Caminiti", "jobTitle": "CEO & Founder", "image": "https://f8enterprises.com/cole-linnea.jpg", "sameAs": ["https://www.linkedin.com/in/cole-caminiti-hughes-0100981a2/"]},
+    {"@type": "Person", "@id": "https://f8enterprises.com/#luke-hogan", "name": "Luke Hogan", "jobTitle": "CSO & Co-Founder", "image": "https://f8enterprises.com/luke-hogan.jpg"},
+    {"@type": "Person", "@id": "https://f8enterprises.com/#adam-winkler", "name": "Adam Winkler", "jobTitle": "COO & Co-Founder", "image": "https://f8enterprises.com/adam-winkler.jpg"}
+  ],
   "sameAs": ["https://www.instagram.com/f8enterprises.co/", "https://www.linkedin.com/in/cole-caminiti-hughes-0100981a2/"],
   "knowsAbout": ["Brand partnerships", "Marketing", "Sponsorships", "Influencer marketing", "Creator campaigns", "Growth and outreach"]
 }
 </script>
 <script>document.documentElement.classList.add('js')</script>
-<style>.footer-social{display:flex;gap:10px;align-items:center}.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid currentColor;opacity:.75;transition:opacity .2s,transform .2s}.footer-social a:hover{opacity:1;transform:translateY(-1px)}.about-photo-portrait{max-width:340px}.about-photo-portrait::before,.about-photo-portrait::after{display:none}.about-photo-portrait img{aspect-ratio:4/5;border-radius:22px}</style>
+<style>.footer-social{display:flex;gap:10px;align-items:center}.footer-social a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid currentColor;opacity:.75;transition:opacity .2s,transform .2s}.footer-social a:hover{opacity:1;transform:translateY(-1px)}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -206,24 +215,60 @@
   </section>
 
   <section class="section" id="about" aria-labelledby="about-title">
-    <div class="wrap about-grid">
-      <div class="about-photo about-photo-portrait reveal">
-        <picture>
-          <source srcset="cole-linnea.webp" type="image/webp">
-          <img src="cole-linnea.jpg" alt="Cole Caminiti, Founder and CEO of F8 Enterprises, with his wife Linnea in the Colorado mountains" width="800" height="1000" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <div class="reveal">
+    <div class="wrap">
+      <div class="section-head reveal">
         <p class="eyebrow">About</p>
-        <h2 id="about-title">Cole Caminiti, Founder &amp; CEO</h2>
-        <p>I'm a sales and relationship professional at heart. I've spent my career building trust with decision-makers, solving problems quickly, and closing, with an award-winning sales track record to show for it.</p>
-        <p>I founded F8 Enterprises in 2023 because I saw too many great businesses with something worth talking about and no clear way to get it in front of the right people. F8 is a marketing agency focused on brand partnerships, for every industry and every kind of client. I find the right partners, handle the outreach and negotiation, and keep every deal simple and honest.</p>
-        <p>Outside of work, I live in Denver, Colorado with my wife, Linnea, and our two cats, Aurora and Jasper. You'll usually find me on the golf course, snowboarding, or getting outside however I can.</p>
-        <ul class="values">
-          <li>Fit over volume</li>
-          <li>Straight talk</li>
-          <li>Fast follow-through</li>
-        </ul>
+        <h2 id="about-title">The team.</h2>
+      </div>
+      <div class="team-grid">
+        <article class="leader reveal">
+          <div class="leader-photo">
+            <picture>
+              <source srcset="cole-linnea.webp" type="image/webp">
+              <img src="cole-linnea.jpg" alt="Cole Caminiti, CEO and Founder of F8 Enterprises, with his wife Linnea in the Colorado mountains" width="800" height="1000" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="leader-copy">
+            <h3>Cole Caminiti</h3>
+            <p class="leader-role">CEO &amp; Founder</p>
+            <p>I'm a sales and relationship professional at heart. I've spent my career building trust with decision-makers, solving problems quickly, and closing, with an award-winning sales track record to show for it.</p>
+            <p>I founded F8 Enterprises in 2023 because I saw too many great businesses with something worth talking about and no clear way to get it in front of the right people. F8 is a marketing agency focused on brand partnerships, for every industry and every kind of client. I find the right partners, handle the outreach and negotiation, and keep every deal simple and honest.</p>
+            <p>Outside of work, I live in Denver, Colorado with my wife, Linnea, and our two cats, Aurora and Jasper. You'll usually find me on the golf course, snowboarding, or getting outside however I can.</p>
+            <ul class="values">
+              <li>Fit over volume</li>
+              <li>Straight talk</li>
+              <li>Fast follow-through</li>
+            </ul>
+          </div>
+        </article>
+        <article class="leader reveal">
+          <div class="leader-photo">
+            <picture>
+              <source srcset="luke-hogan.webp" type="image/webp">
+              <img src="luke-hogan.jpg" alt="Luke Hogan, CSO and Co-Founder of F8 Enterprises" width="800" height="1000" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="leader-copy">
+            <h3>Luke Hogan</h3>
+            <p class="leader-role">CSO &amp; Co-Founder</p>
+            <p>I'm Luke, CSO &amp; Co-Founder of F8 Enterprises. F8 Enterprises was created to care about finding the partnerships that actually make sense for both sides, and then making sure the deal gets done, ensuring creators and brands know exactly where things stand without needing to distract from their mission.</p>
+            <p>Outside of work, I'm a fan of anything adrenaline-related, from surfing to snowboarding to skydiving. I like to live life to the fullest and have fun while doing it!</p>
+          </div>
+        </article>
+        <article class="leader reveal">
+          <div class="leader-photo">
+            <picture>
+              <source srcset="adam-winkler.webp" type="image/webp">
+              <img src="adam-winkler.jpg" alt="Adam Winkler, COO and Co-Founder of F8 Enterprises" width="800" height="1000" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="leader-copy">
+            <h3>Adam Winkler</h3>
+            <p class="leader-role">COO &amp; Co-Founder</p>
+            <p>As COO &amp; Co-Founder of F8 Enterprises, I leverage my background in enterprise sales, strategic partnerships, and business development to help content creators and brands build meaningful, mutually beneficial partnerships. My focus is on driving growth, scaling operations, and turning creative opportunities into lasting business relationships.</p>
+            <p>Outside of work, I enjoy golfing, fly fishing, skiing, and exploring the Colorado outdoors.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -234,7 +279,7 @@
       <div class="reveal">
         <p class="eyebrow eyebrow-light">Contact</p>
         <h2 id="contact-title">Let's talk.</h2>
-        <p>Brand, business or creator — if there's a fit, we'll find it. Reach out directly and you'll hear back from me.</p>
+        <p>Brand, business or creator — if there's a fit, we'll find it. Reach out directly and you'll hear back from us.</p>
         <ul class="contact-list">
           <li><span>Email</span><a href="mailto:cole@f8enterprises.com">cole@f8enterprises.com</a></li>
           <li><span>Phone</span><a href="tel:+18044029353">(804) 402-9353</a></li>
