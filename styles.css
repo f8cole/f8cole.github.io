@@ -199,7 +199,6 @@ a.quote-role:hover{color:var(--navy2);text-decoration:underline;text-underline-o
 .contact .form p{color:var(--muted)}
 .contact .form .form-kicker{color:var(--blue-ink)}
 .contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
-.contact-book{margin-top:28px}
 .contact-list{list-style:none;margin-top:34px;display:grid;gap:14px}
 .contact-list li{display:flex;gap:16px;align-items:baseline;font-size:18px;color:#fff;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:14px}
 .contact-list > li > span:first-child{width:92px;flex:none;font-size:12.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--sky)}
@@ -280,7 +279,6 @@ a.quote-role:hover{color:var(--navy2);text-decoration:underline;text-underline-o
   .proof{margin-top:-28px}
   .proof-grid{grid-template-columns:1fr}
   .proof-item{padding:22px 20px}
-  .contact-book{width:100%}
   .ind-list{gap:8px}
   .ind-list li{padding:9px 14px 9px 12px;font-size:14px;gap:8px}
   .ind-list svg{width:18px;height:18px;flex:none}
