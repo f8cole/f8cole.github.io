@@ -14,6 +14,19 @@
     const r = document.querySelector(`input[name="type"][value="${a.dataset.type}"]`); if (r) r.checked = true;
   }));
 
+  document.querySelectorAll('.copy-email').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const email = btn.dataset.email || '';
+      try {
+        await navigator.clipboard.writeText(email);
+        btn.textContent = 'Copied';
+      } catch {
+        btn.textContent = 'Copy failed';
+      }
+      setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+    });
+  });
+
   // Scroll reveal
   const els = document.querySelectorAll('.reveal');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
