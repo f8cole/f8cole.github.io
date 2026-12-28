@@ -94,6 +94,13 @@ p{color:var(--muted)}
 .chip-a{top:12%;left:-9%}.chip-a::before{background:var(--steel)}
 .chip-b{bottom:12%;right:-9%}.chip-b::before{background:var(--navy2)}
 
+/* proof strip */
+.proof{position:relative;z-index:2;margin-top:-48px;padding:0 0 8px}
+.proof-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.proof-item{background:#fff;padding:28px 24px 26px;display:grid;gap:8px;align-content:start}
+.proof-item strong{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:clamp(1.35rem,1rem + 1vw,1.85rem);letter-spacing:-.02em;line-height:1.05;color:var(--navy)}
+.proof-item span{font-size:14px;line-height:1.45;color:var(--muted)}
+
 /* sections */
 .section{padding:var(--space) 0;position:relative}
 .section-tint{background:linear-gradient(180deg,var(--tint),#fff 78%)}
@@ -161,9 +168,14 @@ p{color:var(--muted)}
 .quote blockquote{margin:0}
 .quote blockquote::before{content:"\201C";display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:68px;line-height:.72;color:var(--steel);margin-bottom:16px}
 .quote blockquote p{margin:0;font-size:1.02rem;line-height:1.72;color:var(--ink)}
-.quote figcaption{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);display:grid;gap:3px}
-.quote-name{font-weight:700;color:var(--navy);font-size:1.05rem;letter-spacing:-.02em}
-.quote-role{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13.5px;color:var(--blue-ink)}
+.quote figcaption{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;gap:14px}
+.quote figcaption picture{flex:none;display:block;width:80px;height:80px}
+.quote figcaption img{width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:center;background:var(--tint);border:2px solid #fff;box-shadow:0 0 0 2px var(--steel),0 10px 22px -14px rgba(15,31,75,.5)}
+.quote-meta{display:grid;gap:3px;min-width:0}
+.quote-name{font-weight:700;color:var(--navy);font-size:1.05rem;letter-spacing:-.02em;text-decoration:none}
+a.quote-name:hover{color:var(--navy2);text-decoration:underline;text-underline-offset:3px}
+.quote-role{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13.5px;color:var(--blue-ink);text-decoration:none;width:fit-content}
+a.quote-role:hover{color:var(--navy2);text-decoration:underline;text-underline-offset:3px}
 
 /* about / team */
 .team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:64px;align-items:start}
@@ -184,14 +196,20 @@ p{color:var(--muted)}
 .contact-route{position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;pointer-events:none}
 .contact h2{color:#fff}
 .contact p{color:rgba(255,255,255,.78)}
+.contact .form p{color:var(--muted)}
+.contact .form .form-kicker{color:var(--blue-ink)}
 .contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
 .contact-list{list-style:none;margin-top:34px;display:grid;gap:14px}
 .contact-list li{display:flex;gap:16px;align-items:baseline;font-size:18px;color:#fff;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:14px}
-.contact-list span{width:92px;flex:none;font-size:12.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--sky)}
+.contact-list > li > span:first-child{width:92px;flex:none;font-size:12.5px;text-transform:uppercase;letter-spacing:.14em;color:var(--sky)}
 .contact-list a{text-decoration:none;font-weight:600;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease)}
 .contact-list a:hover{background-size:100% 1px}
+.contact-email{display:flex;flex-wrap:wrap;align-items:center;gap:10px;width:auto;font-size:inherit;letter-spacing:0;text-transform:none;color:#fff}
+.copy-email{appearance:none;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;padding:5px 12px;font:600 12px/1.2 Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .2s,border-color .2s}
+.copy-email:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5)}
 .contact :focus-visible{outline-color:var(--sky)}
 .form{background:#fff;border-radius:24px;padding:34px;display:grid;gap:16px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.form-kicker{margin:0;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--blue-ink)}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .form label{display:grid;gap:7px;font-size:13px;font-weight:600;color:var(--navy)}
 .form input:not([type=radio]),.form textarea{font:inherit;font-size:15px;font-weight:400;color:var(--ink);padding:12px 14px;border:1px solid #CFDAE8;border-radius:12px;background:#FBFDFF;outline:none;transition:border-color .2s,box-shadow .2s;resize:vertical;width:100%}
@@ -229,6 +247,7 @@ p{color:var(--muted)}
   .steps{grid-template-columns:repeat(2,1fr);row-gap:44px}
   .steps::before{display:none}
   .chip-a{left:-4%}.chip-b{right:-4%}
+  .proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:900px){
   .creator-band{grid-template-columns:auto 1fr}
@@ -257,6 +276,9 @@ p{color:var(--muted)}
   .wrap{width:calc(100% - 40px)}
   .hero-art{display:none}
   .hero{padding:44px 0 110px}
+  .proof{margin-top:-28px}
+  .proof-grid{grid-template-columns:1fr}
+  .proof-item{padding:22px 20px}
   .ind-list{gap:8px}
   .ind-list li{padding:9px 14px 9px 12px;font-size:14px;gap:8px}
   .ind-list svg{width:18px;height:18px;flex:none}
@@ -277,10 +299,12 @@ p{color:var(--muted)}
   .quote{padding:28px 24px 24px}
   .quote blockquote::before{font-size:56px;margin-bottom:12px}
   .quote blockquote p{font-size:1rem}
+  .quote figcaption{gap:12px;padding-top:18px}
+  .quote figcaption picture,.quote figcaption img{width:72px;height:72px}
   .form{padding:24px}
   .form-row{grid-template-columns:1fr}
   .contact-list li{font-size:16px}
-  .contact-list span{width:78px}
+  .contact-list > li > span:first-child{width:78px}
   .leader{grid-template-columns:1fr;gap:16px}
   .leader-photo{max-width:340px;margin-inline:auto}
   .footer-inner{flex-direction:column;align-items:flex-start}
