@@ -161,7 +161,10 @@ p{color:var(--muted)}
 .quote blockquote{margin:0}
 .quote blockquote::before{content:"\201C";display:block;font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:800;font-size:68px;line-height:.72;color:var(--steel);margin-bottom:16px}
 .quote blockquote p{margin:0;font-size:1.02rem;line-height:1.72;color:var(--ink)}
-.quote figcaption{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);display:grid;gap:3px}
+.quote figcaption{margin-top:auto;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;gap:14px}
+.quote figcaption picture{flex:none;display:block;width:80px;height:80px}
+.quote figcaption img{width:80px;height:80px;border-radius:50%;object-fit:cover;object-position:center;background:var(--tint);border:2px solid #fff;box-shadow:0 0 0 2px var(--steel),0 10px 22px -14px rgba(15,31,75,.5)}
+.quote-meta{display:grid;gap:3px;min-width:0}
 .quote-name{font-weight:700;color:var(--navy);font-size:1.05rem;letter-spacing:-.02em}
 .quote-role{font-family:'Barlow Condensed',sans-serif;font-style:italic;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13.5px;color:var(--blue-ink)}
 
@@ -277,6 +280,8 @@ p{color:var(--muted)}
   .quote{padding:28px 24px 24px}
   .quote blockquote::before{font-size:56px;margin-bottom:12px}
   .quote blockquote p{font-size:1rem}
+  .quote figcaption{gap:12px;padding-top:18px}
+  .quote figcaption picture,.quote figcaption img{width:72px;height:72px}
   .form{padding:24px}
   .form-row{grid-template-columns:1fr}
   .contact-list li{font-size:16px}
